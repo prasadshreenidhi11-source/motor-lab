@@ -1,16 +1,41 @@
-# React + Vite
+# Motor Lab: Automotive Engineering in 3D
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> An interactive 3D look inside a performance car.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_site-2ea44f?style=for-the-badge)](https://motor-lab-woad.vercel.app) ![Stack](https://img.shields.io/badge/Built_with-React-61DAFB?style=for-the-badge)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Preview
 
-## React Compiler
+![Motor Lab: Automotive Engineering in 3D hero section](docs/hero.jpg)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About
 
-## Expanding the ESLint configuration
+A dark, cinematic site where visitors explore car components as 3D models.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- 3D car, engine, alloy wheel and brake rotor models
+- Clickable hotspots with part information
+- Diagnostics and inspection sections
+- Expertise, Why Choose Us and closing call to action
+
+## Tech stack
+
+React · Vite · Three.js · React Three Fiber · Drei · GSAP
+
+## Run it locally
+
+Requires Node.js 20 or newer.
+
+```bash
+git clone https://github.com/prasadshreenidhi11-source/motor-lab.git
+cd motor-lab
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
+
+## Author
+
+**Shreenidhi Prasad** · [GitHub](https://github.com/prasadshreenidhi11-source)
